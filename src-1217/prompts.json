@@ -1,0 +1,345 @@
+[
+ {
+  "key": "LX1",
+  "model": "L",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/LX1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy1.png",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy2.png"
+  ],
+  "dur": 10.7,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same beige satin button-up pajama set and a red Santa hat as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nin every scene and after every cut, she is the woman from the reference images, wearing exactly the clothes the woman in the reference video wears at that moment\nthe dining table is dark walnut and the kitchen walls are sage green\nno text, logos or captions on screen"
+ },
+ {
+  "key": "LX2",
+  "model": "L",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/LX2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy1.png",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy2.png"
+  ],
+  "dur": 6.34,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same cream fleece hoodie as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nsoft warm fairy lights glow in the dark background\nno text, logos or captions on screen"
+ },
+ {
+  "key": "KX1",
+  "model": "K",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/KX1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie2.png"
+  ],
+  "dur": 6.41,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same fitted lilac t-shirt as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe white Christmas tree behind her is a silver tinsel tree\nno text, logos or captions on screen"
+ },
+ {
+  "key": "KX2",
+  "model": "K",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/KX2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie2.png"
+  ],
+  "dur": 11.54,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same oversized cream knit sweater and cream sweatpants as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe pink ornaments on the Christmas tree are red and gold\nno text, logos or captions on screen"
+ },
+ {
+  "key": "KX3",
+  "model": "K",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/KX3.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie2.png"
+  ],
+  "dur": 7.45,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same white long-sleeve crop top and light-wash wide-leg jeans as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe house siding behind the hedge is white\nno text, logos or captions on screen"
+ },
+ {
+  "key": "VX1",
+  "model": "V",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/VX1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver2.png"
+  ],
+  "dur": 5.99,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same oversized plain navy sweatshirt with no print as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images, with a much larger, fuller chest\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe walls are light sage green\nno text, logos or captions on screen"
+ },
+ {
+  "key": "VX2",
+  "model": "V",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/VX2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver2.png"
+  ],
+  "dur": 11.24,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same cream knit sweater and light pants as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images, with a much larger, fuller chest\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nin every scene and after every cut, she is the woman from the reference images, wearing exactly the clothes the woman in the reference video wears at that moment\nthe wrapping paper is green instead of red\nno text, logos or captions on screen"
+ },
+ {
+  "key": "VX3",
+  "model": "V",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/VX3.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver2.png"
+  ],
+  "dur": 8.4,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same fitted white long-sleeve top, white pants and white boots as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images, with a much larger, fuller chest\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nin every scene and after every cut, she is the woman from the reference images, wearing exactly the clothes the woman in the reference video wears at that moment\nthe gift box on her head is red with a gold ribbon\nno text, logos or captions on screen"
+ },
+ {
+  "key": "JX1",
+  "model": "J",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/JX1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_jade1.jpg"
+  ],
+  "dur": 10.33,
+  "prompt": "swap the female character in the reference video with the female character in reference image 1, no tattoos\nuse the exact same black long-sleeve top with a crescent moon print and a black skirt as the character in the reference video, not the clothes from the reference image\ncopy her exact face and body figure from the reference image\nher face must be fully replaced: she has the exact face of the woman in the reference image 1, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe hallway floor is dark grey tile, and the comment screenshot box is removed\nno text, logos or captions on screen"
+ },
+ {
+  "key": "JX2",
+  "model": "J",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/JX2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_jade1.jpg"
+  ],
+  "dur": 11.9,
+  "prompt": "swap the female character in the reference video with the female character in reference image 1, no tattoos\nuse the exact same black and white goth Santa dress with white fur trim, black Santa hat and black thigh-high stockings as the character in the reference video, not the clothes from the reference image\ncopy her exact face and body figure from the reference image\nher face must be fully replaced: she has the exact face of the woman in the reference image 1, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe hallway walls are dark charcoal\nno text, logos or captions on screen"
+ },
+ {
+  "key": "JX3",
+  "model": "J",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/JX3.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_jade1.jpg"
+  ],
+  "dur": 12.33,
+  "prompt": "swap the female character in the reference video with the female character in reference image 1, no tattoos\nuse the exact same white fluffy Santa hat, glasses and a black spiderweb print top as the character in the reference video, not the clothes from the reference image\ncopy her exact face and body figure from the reference image\nher face must be fully replaced: she has the exact face of the woman in the reference image 1, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe LED lights in the room are red instead of purple\nno text, logos or captions on screen"
+ },
+ {
+  "key": "LN1",
+  "model": "L",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/LN1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy1.png",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy2.png"
+  ],
+  "dur": 7.43,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same oversized red sweatshirt with bare legs as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nin every scene and after every cut, she is the woman from the reference images, wearing exactly the clothes the woman in the reference video wears at that moment\nthe TV shows a plain fireworks countdown screen with no title or logo, and the sofa is dark green velvet\nno text, logos or captions on screen"
+ },
+ {
+  "key": "LN2",
+  "model": "L",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/LN2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy1.png",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy2.png"
+  ],
+  "dur": 14.65,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same black strapless mini dress with sheer black tights, then the oversized purple hoodie she pulls on top as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nin every scene and after every cut, she is the woman from the reference images, wearing exactly the clothes the woman in the reference video wears at that moment\nthe TV shows fireworks and the rug is cream\nno text, logos or captions on screen"
+ },
+ {
+  "key": "LN3",
+  "model": "L",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/LN3.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy1.png",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy2.png"
+  ],
+  "dur": 9.12,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same white off-shoulder long-sleeve top over a cami and blue jeans as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe boutique walls are blush pink\nno text, logos or captions on screen"
+ },
+ {
+  "key": "KN1",
+  "model": "K",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/KN1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie2.png"
+  ],
+  "dur": 10.12,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same fitted white long-sleeve top, holding a pink phone as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe plant wall behind her is a cream curtain\nno text, logos or captions on screen"
+ },
+ {
+  "key": "KN2",
+  "model": "K",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/KN2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie2.png"
+  ],
+  "dur": 5.34,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same oversized cream fur coat as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe wall behind her is pale blue\nno text, logos or captions on screen"
+ },
+ {
+  "key": "KN3",
+  "model": "K",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/KN3.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie2.png"
+  ],
+  "dur": 14.88,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same cream teddy coat as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe car interior is tan leather\nno text, logos or captions on screen"
+ },
+ {
+  "key": "VN1",
+  "model": "V",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/VN1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver2.png"
+  ],
+  "dur": 9.93,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same red fleece zip jacket, olive crop top, beige cargo pants and white sneakers as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images, with a much larger, fuller chest\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe parked cars along the street are all dark blue\nno text, logos or captions on screen"
+ },
+ {
+  "key": "VN2",
+  "model": "V",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/VN2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver2.png"
+  ],
+  "dur": 14.65,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same black top as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images, with a much larger, fuller chest\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe hallway walls are light pink\nno text, logos or captions on screen"
+ },
+ {
+  "key": "VN3",
+  "model": "V",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/VN3.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver2.png"
+  ],
+  "dur": 7.1,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same pink cropped sweater, camo cargo pants and a pink shopping bag as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images, with a much larger, fuller chest\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe stacked gifts she carries are wrapped in silver paper\nno text, logos or captions on screen"
+ },
+ {
+  "key": "JN1",
+  "model": "J",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/JN1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_jade1.jpg"
+  ],
+  "dur": 10.35,
+  "prompt": "swap the female character in the reference video with the female character in reference image 1, no tattoos\nuse the exact same oversized white sweater, then a black strapless mini dress after the transition as the character in the reference video, not the clothes from the reference image\ncopy her exact face and body figure from the reference image\nher face must be fully replaced: she has the exact face of the woman in the reference image 1, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nin every scene and after every cut, she is the woman from the reference image, wearing exactly the clothes the woman in the reference video wears at that moment\nthe wall and door are dark green\nno text, logos or captions on screen"
+ },
+ {
+  "key": "JN2",
+  "model": "J",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/JN2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_jade1.jpg"
+  ],
+  "dur": 5.39,
+  "prompt": "swap the female character in the reference video with the female character in reference image 1, no tattoos\nuse the exact same red pleated mini skirt and white tee, then a long cream slip dress as the character in the reference video, not the clothes from the reference image\ncopy her exact face and body figure from the reference image\nher face must be fully replaced: she has the exact face of the woman in the reference image 1, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nin every scene and after every cut, she is the woman from the reference image, wearing exactly the clothes the woman in the reference video wears at that moment\nthe bedroom walls are black\nno text, logos or captions on screen"
+ },
+ {
+  "key": "JN3",
+  "model": "J",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/JN3.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_jade1.jpg"
+  ],
+  "dur": 7.33,
+  "prompt": "swap the female character in the reference video with the female character in reference image 1, no tattoos\nuse the exact same glasses and a cream fleece jacket over a black top as the character in the reference video, not the clothes from the reference image\ncopy her exact face and body figure from the reference image\nher face must be fully replaced: she has the exact face of the woman in the reference image 1, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe store shelves hold plain unlabeled boxes in pastel colors, with no brand names\nno text, logos or captions on screen"
+ },
+ {
+  "key": "LG1",
+  "model": "L",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/LG1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy1.png",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy2.png"
+  ],
+  "dur": 6.59,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same plain white t-shirt with no logo, grey shorts and white sneakers as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nall gym logos and wall branding are removed\nno text, logos or captions on screen"
+ },
+ {
+  "key": "LG2",
+  "model": "L",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/LG2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy1.png",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy2.png"
+  ],
+  "dur": 7.71,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same light beige sports bra and matching biker shorts, with headphones as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe back wall is dark green with no posters\nno text, logos or captions on screen"
+ },
+ {
+  "key": "LG3",
+  "model": "L",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/LG3.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy1.png",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_lucy2.png"
+  ],
+  "dur": 6.57,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same black crop tank, light blue leggings and white sneakers as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe back wall is deep blue\nno text, logos or captions on screen"
+ },
+ {
+  "key": "KG1",
+  "model": "K",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/KG1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie2.png"
+  ],
+  "dur": 9.59,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same grey oversized tee over blue long sleeves, grey trousers and a white tote bag as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nin every scene and after every cut, she is the woman from the reference images, wearing exactly the clothes the woman in the reference video wears at that moment\nthe plant wall in the hallway is plain white\nno text, logos or captions on screen"
+ },
+ {
+  "key": "KG2",
+  "model": "K",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/KG2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_katie2.png"
+  ],
+  "dur": 6.1,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same black sports bra and black shorts as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe curtain behind her is a plain grey wall\nno text, logos or captions on screen"
+ },
+ {
+  "key": "VG1",
+  "model": "V",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/VG1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver1.jpg",
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_ver2.png"
+  ],
+  "dur": 10.12,
+  "prompt": "swap the female character in the reference video with the female character in reference images 1 to 2, no tattoos\nuse the exact same pink cropped sweatshirt and grey shorts as the character in the reference video, not the clothes from the reference images\ncopy her exact face and body figure from the reference images, with a much larger, fuller chest\nher face must be fully replaced: she has the exact face of the woman in the reference images 1 to 2, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe gym walls are navy\nno text, logos or captions on screen"
+ },
+ {
+  "key": "JG1",
+  "model": "J",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/JG1.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_jade1.jpg"
+  ],
+  "dur": 13.12,
+  "prompt": "swap the female character in the reference video with the female character in reference image 1, no tattoos\nuse the exact same white long-sleeve crop top and black leggings, then a green tee and grey shorts as the character in the reference video, not the clothes from the reference image\ncopy her exact face and body figure from the reference image\nher face must be fully replaced: she has the exact face of the woman in the reference image 1, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nin every scene and after every cut, she is the woman from the reference image, wearing exactly the clothes the woman in the reference video wears at that moment\nthe gym has red accent lights\nno text, logos or captions on screen"
+ },
+ {
+  "key": "JG2",
+  "model": "J",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/JG2.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_jade1.jpg"
+  ],
+  "dur": 10.86,
+  "prompt": "swap the female character in the reference video with the female character in reference image 1, no tattoos\nuse the exact same black zip-up jacket, black sports bra and black leggings as the character in the reference video, not the clothes from the reference image\ncopy her exact face and body figure from the reference image\nher face must be fully replaced: she has the exact face of the woman in the reference image 1, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe wall and door are black\nno text, logos or captions on screen"
+ },
+ {
+  "key": "JG3",
+  "model": "J",
+  "src": "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/JG3.mp4",
+  "refs": [
+   "https://raw.githubusercontent.com/Bland-1/irt-relay/main/src-1217/ref_jade1.jpg"
+  ],
+  "dur": 12.0,
+  "prompt": "swap the female character in the reference video with the female character in reference image 1, no tattoos\nuse the exact same black sleeveless turtleneck and brown wide-leg pants as the character in the reference video, not the clothes from the reference image\ncopy her exact face and body figure from the reference image\nher face must be fully replaced: she has the exact face of the woman in the reference image 1, not the face of the woman in the reference video\neveryone else stays exactly the same\nsame setting, camera, actions and timing as the reference video\nthe gym walls are dark grey\nno text, logos or captions on screen"
+ }
+]
